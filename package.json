@@ -4,7 +4,7 @@
   "description": "Realtime collaborative checkbox board with auth, Redis, and Socket.IO",
   "main": "index.js",
   "scripts": {
-    "start": "node --env-file=.env index.js",
+    "start": "node index.js",
     "dev": "node --watch --env-file=.env index.js"
   },
   "keywords": [],
