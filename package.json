@@ -1,0 +1,20 @@
+{
+  "name": "f_h_checkbox",
+  "version": "1.0.0",
+  "description": "Realtime collaborative checkbox board with auth, Redis, and Socket.IO",
+  "main": "index.js",
+  "scripts": {
+    "start": "node --env-file=.env index.js",
+    "dev": "node --watch --env-file=.env index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "express": "^5.2.1",
+    "ioredis": "^5.10.1",
+    "jsonwebtoken": "^9.0.3",
+    "socket.io": "^4.8.3"
+  }
+}
