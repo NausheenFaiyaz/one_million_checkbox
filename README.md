@@ -2,6 +2,11 @@
 
 Realtime collaborative checkbox board built for Web Dev Cohort 2026 using Node.js, Express, Socket.IO, Redis, custom rate limiting, and OIDC authentication.
 
+## Live Demo
+
+- Deployed Project: `https://one-million-checkbox-5a41.onrender.com`
+- YouTube Demo (Unlisted): `https://youtu.be/7dYR40oMuNk?si=MCpGaDO2nql1-pa6`
+
 ## Project Overview
 
 This project is a real-time shared checkbox board where authenticated users can toggle checkboxes and see updates instantly across all connected clients.
